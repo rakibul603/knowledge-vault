@@ -15,11 +15,19 @@
 
 .btn {
     background-color: #469165;
-    padding: 12px 16px;
+    padding: 16px 20px;
     color: #ffffff;
     border: none;
     border-radius: 4px;
     font-weight: 600;
+    border: 1px solid #469165;
+    cursor: pointer;
+}
+
+.btn:hover {
+    color: #469165;
+    background-color: transparent;
+    border: 1px solid #469165;
 }
 
 /* main style  */
@@ -50,19 +58,96 @@
 /* banner style  */
 
 #banner-section {
-
     background-image: url('../assets/hero-bg.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     width: 100%;
-    height: 84vh;
+    height: 88vh;
 }
 
-#banner-section .banner-content {
+#banner-section .banner-section-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 100vh
+}
 
-    max-width: 770px;
-    margin: 0 auto;
+
+.banner-section-info .banner-section-early-access {
+    background-color: #fff;
+    border-radius: 20px;
+    padding: 10px 12px;
+    margin: 16px 0;
+    cursor: pointer;
+}
+
+.banner-section-info .banner-section-early-access p {
+    color: #30B868;
+}
+
+.banner-section-info h1 {
+    color: #fff;
+    font-size: 60px;
+}
+
+.banner-section-info .banner-heading {
+    color: #30B868;
+}
+
+
+
+.banner-section-info > p {
+    color: #fff;
+    max-width: 530px;
+    line-height: 24px;
+    margin: 20px 0;
+}
+
+.banner-section-info .banner-section-button {
+    display: flex;
+    gap: 16px;
+}
+
+.banner-section-info .banner-section-button .main-button {
+    background-color: #469165;
+    padding: 16px 20px;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    border: 1px solid #469165;
+    cursor: pointer;
+}
+
+.banner-section-info .banner-section-button .main-button:hover {
+    background-color: transparent;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    border: 1px solid #ffffff;
+    cursor: pointer;
+}
+
+.banner-section-info .banner-section-button .outline-button {
+    background-color: transparent;
+    padding: 16px 20px;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    border: 1px solid #ffffff;
+    cursor: pointer;
+}
+
+.banner-section-info .banner-section-button .outline-button:hover {
+    color: #469165;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    border: 1px solid #469165;
 }
 
 #banner-bottom {
@@ -328,8 +413,8 @@ footer .footer-container .footer-info {
 
 }
 
-.footer-container hr { 
-    margin: 50px 0 20px; 
+.footer-container hr {
+    margin: 50px 0 20px;
     border: 1px solid #ffffff1b;
 }
 

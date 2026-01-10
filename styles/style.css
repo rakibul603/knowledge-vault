@@ -181,7 +181,7 @@
 
 }
 
-.solution-container .solution-container-info > p {
+.solution-container .solution-container-info>p {
     color: #627382;
     line-height: 20px;
     width: 400px;
@@ -192,15 +192,69 @@
     margin-top: 20px;
     gap: 6px;
 }
-.solution-container-info .item-checkmark-container .item-checkmark { 
-   background-color: #30B868;
+
+.solution-container-info .item-checkmark-container .item-checkmark {
+    background-color: #30B868;
     width: 20px;
-    height:20px;
+    height: 20px;
     font-size: 10px;
     border-radius: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
     color: #ffffff;
-    
+
+}
+
+.solution-container-info .item-checkmark-container .item-checkmark p {
+    color: #001931;
+    line-height: 20px;
+}
+
+
+
+#early-access {
+    width: 85%;
+    max-width: 1260px;
+    margin: 0 auto;
+
+}
+
+#early-access .early-access-container {
+    text-align: center;
+    background-color: #F7F6F2;
+    padding: 80px;
+    border-radius: 12px;
+}
+
+#early-access .early-access-container h2 {
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+#early-access .early-access-container>p {
+    color: #627382;
+    margin: 20px;
+    width: 500px;
+    margin: 0 auto;
+}
+
+#early-access .early-access-container button { 
+    margin: 20px 0;
+}
+
+#early-access .early-access-subtext {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+#early-access .early-access-subtext p { 
+    color: #627382;
+   
+
+}
+
+#early-access .early-access-subtext p i {
+ font-size: 10px;
 }

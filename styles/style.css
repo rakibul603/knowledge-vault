@@ -106,7 +106,7 @@
     align-items: center;
     text-align: center;
     border-radius: 8px;
-    box-shadow:  1px -2px 10px  #92070714;
+    box-shadow: 1px -2px 10px #92070714;
     padding: 50px 24px;
 }
 
@@ -128,15 +128,79 @@
 
 }
 
-.card-container .info-card h2 { 
+.card-container .info-card h2 {
     color: #001931;
     font-size: 24px;
     margin: 16px 0;
 
 }
-.card-container .info-card p { 
+
+.card-container .info-card p {
     color: #627382;
     line-height: 20px;
 
 }
 
+
+#solution {
+    width: 85%;
+    max-width: 1260px;
+    margin: 0 auto;
+    padding: 120px 0;
+}
+
+#solution .solution-container {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.solution-container .solution-container-image {
+    max-width: 600px;
+}
+
+.solution-container .solution-container-image img {
+    width: 100%;
+}
+
+.solution-container .solution-container-info {
+    max-width: 700px;
+
+}
+
+.solution-container .solution-container-info h6 {
+    color: #469165;
+
+
+}
+
+.solution-container .solution-container-info h2 {
+    color: #001931;
+    font-size: 48px;
+    margin: 16px 0;
+
+}
+
+.solution-container .solution-container-info > p {
+    color: #627382;
+    line-height: 20px;
+    width: 400px;
+}
+
+.solution-container-info .item-checkmark-container {
+    display: flex;
+    margin-top: 20px;
+    gap: 6px;
+}
+.solution-container-info .item-checkmark-container .item-checkmark { 
+   background-color: #30B868;
+    width: 20px;
+    height:20px;
+    font-size: 10px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    
+}
